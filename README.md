@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="icons/icon128.png" alt="Numero icon" width="96">
+  <img src="icons/icon128.png" alt="Numero icon" width="48">
 </p>
 
 <h1 align="center">Numero</h1>
